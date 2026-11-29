@@ -22,7 +22,7 @@ export const categories = [
     name: '大学杂谈',
     description: '大学阶段的杂谈。',
     wechatAlbumId: '4519548862998609923',
-    wechatCount: 13,
+    wechatCount: 16,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519548862998609923#wechat_redirect',
   },
@@ -32,7 +32,7 @@ export const categories = [
     name: '实习+校招',
     description: '实习与校招相关的记录。',
     wechatAlbumId: '4519543932728475649',
-    wechatCount: 66,
+    wechatCount: 72,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519543932728475649#wechat_redirect',
   },
@@ -42,7 +42,7 @@ export const categories = [
     name: '面经',
     description: '面试经验。',
     wechatAlbumId: '4519552702984585219',
-    wechatCount: 54,
+    wechatCount: 69,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519552702984585219#wechat_redirect',
   },
@@ -52,7 +52,7 @@ export const categories = [
     name: '网安面经图解',
     description: '网络安全面经图解。',
     wechatAlbumId: '4724170096997400576',
-    wechatCount: 8,
+    wechatCount: 11,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4724170096997400576#wechat_redirect',
   },
@@ -62,7 +62,7 @@ export const categories = [
     name: '网安毕业薪资',
     description: '网络安全专业的毕业薪资记录。',
     wechatAlbumId: '4519549441225359363',
-    wechatCount: 8,
+    wechatCount: 9,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519549441225359363#wechat_redirect',
   },
