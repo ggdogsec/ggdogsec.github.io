@@ -3,21 +3,27 @@ import { resolveAnalytics } from '../lib/analytics';
 import { site } from '../data/site';
 
 const analytics = resolveAnalytics(site.analytics);
+
+/**
+ * Baidu's install check looks for the site ID inside hm.js?….
+ * define:vars wraps the loader and splits that ID out of the URL, so the
+ * official snippet is emitted as raw HTML with the URL already inlined.
+ * baiduId stays configurable; only a validated alphanumeric ID is used.
+ */
+const baiduSnippet = analytics.baiduId
+  ? `<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?${analytics.baiduId}";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>`
+  : '';
 ---
 
-{
-  analytics.baiduId && (
-    <script is:inline define:vars={{ baiduId: analytics.baiduId }}>
-      var _hmt = _hmt || [];
-      (function () {
-        var hm = document.createElement('script');
-        hm.src = 'https://hm.baidu.com/hm.js?' + baiduId;
-        var s = document.getElementsByTagName('script')[0];
-        s.parentNode.insertBefore(hm, s);
-      })();
-    </script>
-  )
-}
+{baiduSnippet && <Fragment set:html={baiduSnippet} />}
 {
   analytics.umami && (
     <script
