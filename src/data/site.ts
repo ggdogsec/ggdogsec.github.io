@@ -12,7 +12,7 @@ export const site = {
    */
   analytics: {
     /** 百度统计站点 ID（hm.js? 后面那串，仅字母数字）。留空则不加载。 */
-    baiduId: '',
+    baiduId: '28278aa10e41f57bbfafbc1cc37a5b98',
     umami: {
       /** Umami script.js 的 https 地址，例如 https://cloud.umami.is/script.js。需与 websiteId 同时填写才加载。 */
       src: '',
