@@ -1,6 +1,6 @@
 /**
  * WeChat 合集 (albums), in the only display order the site may use.
- * `order` 1..6 is the sequence on the home nav, the category list, and the
+ * `order` 1..7 is the sequence on the home nav, the category list, and the
  * sidebar. Never sort this by name, pinyin, or article count.
  * Display names match the GGDog Sec console export captured 2026-11-03.
  * `wechatCount` is that export's album size, not the number of posts on this site.
@@ -22,7 +22,7 @@ export const categories = [
     name: '大学杂谈',
     description: '大学阶段的杂谈。',
     wechatAlbumId: '4519548862998609923',
-    wechatCount: 24,
+    wechatCount: 17,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519548862998609923#wechat_redirect',
   },
@@ -42,7 +42,7 @@ export const categories = [
     name: '面经',
     description: '面试经验。',
     wechatAlbumId: '4519552702984585219',
-    wechatCount: 77,
+    wechatCount: 78,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519552702984585219#wechat_redirect',
   },
@@ -65,6 +65,16 @@ export const categories = [
     wechatCount: 10,
     wechatUrl:
       'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4519549441225359363#wechat_redirect',
+  },
+  {
+    order: 7,
+    id: '26jie-richang',
+    name: '26届毕业生日常生活+思考记录',
+    description: '26届毕业生的日常生活与思考记录。',
+    wechatAlbumId: '4851648163860021255',
+    wechatCount: 8,
+    wechatUrl:
+      'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYzNzEwNTQ1OA==&action=getalbum&album_id=4851648163860021255#wechat_redirect',
   },
 ] as const;
 
